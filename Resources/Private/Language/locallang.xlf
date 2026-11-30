@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+    <file source-language="en" datatype="plaintext" original="messages" date="2025-07-01UTC10:48:230">
+        <header>
+            <authorName>d-serv GmbH Team</authorName>
+            <authorEmail>server-support@dserv.de</authorEmail>
+        </header>
+        <body>
+            <!-- Backend Module -->
+            <trans-unit id="module.title">
+                <source>Mediaflow</source>
+            </trans-unit>
+            <trans-unit id="module.description">
+                <source>This module integrates the Mediaflow image/video database into the TYPO3 CMS.</source>
+            </trans-unit>
+            <trans-unit id="module.shortDescription">
+                <source>Mediaflow Database Integration</source>
+            </trans-unit>
+            <trans-unit id="module.pageTitle">
+                <source>Mediaflow Extension</source>
+            </trans-unit>
+            <trans-unit id="module.pageSubtitle">
+                <source>File Selector</source>
+            </trans-unit>
+            <trans-unit id="module.fileSelectorTitle">
+                <source>Mediaflow File Selector</source>
+            </trans-unit>
+            <trans-unit id="module.fileSelectorContent">
+                <source>Use the Mediaflow File Selector to browse and select files from your Mediaflow library.</source>
+            </trans-unit>
+
+            <!-- Buttons -->
+            <trans-unit id="button.selectVideo">
+                <source>Select Mediaflow Video</source>
+            </trans-unit>
+            <trans-unit id="button.clearSelection">
+                <source>Clear Selection</source>
+            </trans-unit>
+            <trans-unit id="button.openFileSelector">
+                <source>Open File Selector</source>
+            </trans-unit>
+
+            <!-- Labels -->
+            <trans-unit id="label.currentVideo">
+                <source>Current Video:</source>
+            </trans-unit>
+            <trans-unit id="label.mediaflowId">
+                <source>Mediaflow ID:</source>
+            </trans-unit>
+
+            <!-- Configuration Messages -->
+            <trans-unit id="config.notConfigured">
+                <source>Mediaflow not configured</source>
+            </trans-unit>
+            <trans-unit id="config.pleaseConfigureExtension">
+                <source>Please configure the Mediaflow extension in the Extension Configuration.</source>
+            </trans-unit>
+            <trans-unit id="config.required">
+                <source>Configuration Required</source>
+            </trans-unit>
+            <trans-unit id="config.pleaseConfigureCredentials">
+                <source>Please configure your Mediaflow API credentials in the TYPO3 Extension Configuration:</source>
+            </trans-unit>
+            <trans-unit id="config.step1">
+                <source>Go to Admin Tools → Settings → Extension Configuration</source>
+            </trans-unit>
+            <trans-unit id="config.step2">
+                <source>Find and configure mediaflow</source>
+            </trans-unit>
+            <trans-unit id="config.step3">
+                <source>Enter your Mediaflow Client ID, Client Secret, and Refresh Token</source>
+            </trans-unit>
+            <trans-unit id="config.missing">
+                <source>Missing:</source>
+            </trans-unit>
+            <trans-unit id="config.clientId">
+                <source>Client ID</source>
+            </trans-unit>
+            <trans-unit id="config.clientSecret">
+                <source>Client Secret</source>
+            </trans-unit>
+            <trans-unit id="config.refreshToken">
+                <source>Refresh Token</source>
+            </trans-unit>
+            <trans-unit id="config.pleaseConfigureFirst">
+                <source>Please configure your Mediaflow credentials first (see warning above).</source>
+            </trans-unit>
+
+            <!-- JavaScript Messages - Video Selector -->
+            <trans-unit id="js.videoSelected">
+                <source>Video selected:</source>
+            </trans-unit>
+            <trans-unit id="js.videoSelectionCleared">
+                <source>Video selection cleared</source>
+            </trans-unit>
+            <trans-unit id="js.errorSelectingVideo">
+                <source>Error selecting video:</source>
+            </trans-unit>
+            <trans-unit id="js.errorInitializingSelector">
+                <source>Error initializing video selector:</source>
+            </trans-unit>
+            <trans-unit id="js.fileSelectorNotLoaded">
+                <source>FileSelector library not loaded</source>
+            </trans-unit>
+
+            <!-- JavaScript Messages - File Selector -->
+            <trans-unit id="js.credentialsNotConfigured">
+                <source>Mediaflow credentials not configured. Please configure the extension settings in the TYPO3 backend.</source>
+            </trans-unit>
+            <trans-unit id="js.checkCdnLinks">
+                <source>FileSelector library not loaded. Please check the CDN links.</source>
+            </trans-unit>
+            <trans-unit id="js.error">
+                <source>Error:</source>
+            </trans-unit>
+            <trans-unit id="js.checkConsoleDetails">
+                <source>Check console for details. Ensure: 1) Valid credentials, 2) Internet connection, 3) FileSelector library loaded</source>
+            </trans-unit>
+            <trans-unit id="js.videoEmbeddingNotSupported">
+                <source>Video embedding is not supported here.</source>
+            </trans-unit>
+            <trans-unit id="js.useVideoElement">
+                <source>Please use the Mediaflow Video special element in the content editor to add videos.</source>
+            </trans-unit>
+            <trans-unit id="js.fileImportedSuccess">
+                <source>File Imported Successfully!</source>
+            </trans-unit>
+            <trans-unit id="js.name">
+                <source>Name:</source>
+            </trans-unit>
+            <trans-unit id="js.publicUrl">
+                <source>Public URL:</source>
+            </trans-unit>
+            <trans-unit id="js.viewFile">
+                <source>View File</source>
+            </trans-unit>
+            <trans-unit id="js.importFailed">
+                <source>Import Failed</source>
+            </trans-unit>
+            <trans-unit id="js.checkConsoleNotImported">
+                <source>Check console for details. File was selected but not imported to TYPO3.</source>
+            </trans-unit>
+
+            <!-- JavaScript Messages - File Field Integration -->
+            <trans-unit id="js.pleaseSaveFirst">
+                <source>Please save this content element before adding files from Mediaflow.</source>
+            </trans-unit>
+            <trans-unit id="js.importingFile">
+                <source>Importing file from Mediaflow...</source>
+            </trans-unit>
+            <trans-unit id="js.fileAdded">
+                <source>File added.</source>
+            </trans-unit>
+            <trans-unit id="js.fileAddedRefreshing">
+                <source>File added. Refreshing…</source>
+            </trans-unit>
+            <trans-unit id="js.importFailedPrefix">
+                <source>Import failed:</source>
+            </trans-unit>
+            <trans-unit id="js.containerNotFound">
+                <source>Container not found</source>
+            </trans-unit>
+            <trans-unit id="js.fileSelectorLibraryNotLoaded">
+                <source>Mediaflow FileSelector library not loaded</source>
+            </trans-unit>
+            <trans-unit id="js.errorSelectingFile">
+                <source>Error selecting file:</source>
+            </trans-unit>
+            <trans-unit id="js.errorInitializingFileSelector">
+                <source>Error initializing file selector:</source>
+            </trans-unit>
+            <trans-unit id="js.configurationError">
+                <source>Configuration error:</source>
+            </trans-unit>
+
+            <!-- File Field Controls -->
+            <trans-unit id="button.fromMediaflow">
+                <source>From Mediaflow</source>
+            </trans-unit>
+            <trans-unit id="button.fromMediaflowTitle">
+                <source>Select file from Mediaflow</source>
+            </trans-unit>
+
+            <!-- Frontend Video Element -->
+            <trans-unit id="frontend.video.title">
+                <source>Mediaflow Video</source>
+            </trans-unit>
+            <trans-unit id="frontend.video.id">
+                <source>Video ID:</source>
+            </trans-unit>
+            <trans-unit id="frontend.video.embedCodeNotAvailable">
+                <source>Embed code not available. Please check the Mediaflow configuration.</source>
+            </trans-unit>
+            <trans-unit id="frontend.video.noVideoSelected">
+                <source>No video selected</source>
+            </trans-unit>
+            <trans-unit id="frontend.video.pleaseSelectVideo">
+                <source>Please select a video from the Mediaflow library.</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
+

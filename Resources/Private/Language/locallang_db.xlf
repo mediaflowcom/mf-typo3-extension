@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+    <file source-language="en" datatype="plaintext" original="messages" date="2025-07-01UTC10:48:230">
+        <header>
+            <authorName>d-serv GmbH Team</authorName>
+            <authorEmail>server-support@dserv.de</authorEmail>
+        </header>
+        <body>
+            <!-- Mediaflow Video Content Element -->
+            <trans-unit id="tt_content.CType.mediaflow_video">
+                <source>Mediaflow Video</source>
+            </trans-unit>
+            <trans-unit id="tt_content.CType.mediaflow_video.description">
+                <source>Embed videos from Mediaflow media library</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tabs.mediaflow">
+                <source>Mediaflow</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_mediaflow_id">
+                <source>Mediaflow ID</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_mediaflow_embed_code">
+                <source>Embed Code</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_mediaflow_embed_method">
+                <source>Embed Method</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_mediaflow_poster">
+                <source>Poster Image</source>
+            </trans-unit>
+            <trans-unit id="sys_file_metadata.tx_mediaflow_id">
+                <source>Mediaflow ID</source>
+            </trans-unit>
+
+            <!-- Embed Method Options -->
+            <trans-unit id="tt_content.tx_mediaflow_embed_method.javascript">
+                <source>JavaScript</source>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_mediaflow_embed_method.iframe">
+                <source>iframe</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

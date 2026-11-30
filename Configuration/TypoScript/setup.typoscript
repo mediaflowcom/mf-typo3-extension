@@ -1,0 +1,11 @@
+page.includeCSS {
+    mediaflowVideo = EXT:mediaflow/Resources/Public/Css/MediaflowVideo.css
+}
+
+tt_content.mediaflow_video =< lib.contentElement
+tt_content.mediaflow_video {
+    templateName = MediaflowVideo
+    templateRootPaths {
+        20 = EXT:mediaflow/Resources/Private/Templates/ContentElements/
+    }
+}

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+    <file source-language="en" target-language="de" datatype="plaintext" original="messages" date="2025-07-01UTC10:48:230">
+        <header>
+            <authorName>d-serv GmbH Team</authorName>
+            <authorEmail>server-support@dserv.de</authorEmail>
+        </header>
+        <body>
+            <!-- Backend Module -->
+            <trans-unit id="module.title">
+                <source>Mediaflow</source>
+                <target>Mediaflow</target>
+            </trans-unit>
+            <trans-unit id="module.description">
+                <source>This module integrates the Mediaflow image/video database into the TYPO3 CMS.</source>
+                <target>Dieses Modul integriert die Mediaflow Bild-/Videodatenbank in das TYPO3 CMS.</target>
+            </trans-unit>
+            <trans-unit id="module.shortDescription">
+                <source>Mediaflow Database Integration</source>
+                <target>Mediaflow Datenbankintegration</target>
+            </trans-unit>
+            <trans-unit id="module.pageTitle">
+                <source>Mediaflow Extension</source>
+                <target>Mediaflow Erweiterung</target>
+            </trans-unit>
+            <trans-unit id="module.pageSubtitle">
+                <source>File Selector</source>
+                <target>Dateiauswahl</target>
+            </trans-unit>
+            <trans-unit id="module.fileSelectorTitle">
+                <source>Mediaflow File Selector</source>
+                <target>Mediaflow Dateiauswahl</target>
+            </trans-unit>
+            <trans-unit id="module.fileSelectorContent">
+                <source>Use the Mediaflow File Selector to browse and select files from your Mediaflow library.</source>
+                <target>Verwenden Sie die Mediaflow Dateiauswahl, um Dateien aus Ihrer Mediaflow-Bibliothek zu durchsuchen und auszuwählen.</target>
+            </trans-unit>
+
+            <!-- Buttons -->
+            <trans-unit id="button.selectVideo">
+                <source>Select Mediaflow Video</source>
+                <target>Mediaflow Video auswählen</target>
+            </trans-unit>
+            <trans-unit id="button.clearSelection">
+                <source>Clear Selection</source>
+                <target>Auswahl löschen</target>
+            </trans-unit>
+            <trans-unit id="button.openFileSelector">
+                <source>Open File Selector</source>
+                <target>Dateiauswahl öffnen</target>
+            </trans-unit>
+
+            <!-- Labels -->
+            <trans-unit id="label.currentVideo">
+                <source>Current Video:</source>
+                <target>Aktuelles Video:</target>
+            </trans-unit>
+            <trans-unit id="label.mediaflowId">
+                <source>Mediaflow ID:</source>
+                <target>Mediaflow-ID:</target>
+            </trans-unit>
+
+            <!-- Configuration Messages -->
+            <trans-unit id="config.notConfigured">
+                <source>Mediaflow not configured</source>
+                <target>Mediaflow nicht konfiguriert</target>
+            </trans-unit>
+            <trans-unit id="config.pleaseConfigureExtension">
+                <source>Please configure the Mediaflow extension in the Extension Configuration.</source>
+                <target>Bitte konfigurieren Sie die Mediaflow-Erweiterung in der Erweiterungskonfiguration.</target>
+            </trans-unit>
+            <trans-unit id="config.required">
+                <source>Configuration Required</source>
+                <target>Konfiguration erforderlich</target>
+            </trans-unit>
+            <trans-unit id="config.pleaseConfigureCredentials">
+                <source>Please configure your Mediaflow API credentials in the TYPO3 Extension Configuration:</source>
+                <target>Bitte konfigurieren Sie Ihre Mediaflow-API-Zugangsdaten in der TYPO3 Erweiterungskonfiguration:</target>
+            </trans-unit>
+            <trans-unit id="config.step1">
+                <source>Go to Admin Tools → Settings → Extension Configuration</source>
+                <target>Gehen Sie zu Admin-Werkzeuge → Einstellungen → Erweiterungskonfiguration</target>
+            </trans-unit>
+            <trans-unit id="config.step2">
+                <source>Find and configure mediaflow</source>
+                <target>Suchen und konfigurieren Sie mediaflow</target>
+            </trans-unit>
+            <trans-unit id="config.step3">
+                <source>Enter your Mediaflow Client ID, Client Secret, and Refresh Token</source>
+                <target>Geben Sie Ihre Mediaflow Client-ID, Client Secret und Refresh Token ein</target>
+            </trans-unit>
+            <trans-unit id="config.missing">
+                <source>Missing:</source>
+                <target>Fehlend:</target>
+            </trans-unit>
+            <trans-unit id="config.clientId">
+                <source>Client ID</source>
+                <target>Client-ID</target>
+            </trans-unit>
+            <trans-unit id="config.clientSecret">
+                <source>Client Secret</source>
+                <target>Client Secret</target>
+            </trans-unit>
+            <trans-unit id="config.refreshToken">
+                <source>Refresh Token</source>
+                <target>Refresh Token</target>
+            </trans-unit>
+            <trans-unit id="config.pleaseConfigureFirst">
+                <source>Please configure your Mediaflow credentials first (see warning above).</source>
+                <target>Bitte konfigurieren Sie zuerst Ihre Mediaflow-Zugangsdaten (siehe Warnung oben).</target>
+            </trans-unit>
+
+            <!-- JavaScript Messages - Video Selector -->
+            <trans-unit id="js.videoSelected">
+                <source>Video selected:</source>
+                <target>Video ausgewählt:</target>
+            </trans-unit>
+            <trans-unit id="js.videoSelectionCleared">
+                <source>Video selection cleared</source>
+                <target>Videoauswahl gelöscht</target>
+            </trans-unit>
+            <trans-unit id="js.errorSelectingVideo">
+                <source>Error selecting video:</source>
+                <target>Fehler beim Auswählen des Videos:</target>
+            </trans-unit>
+            <trans-unit id="js.errorInitializingSelector">
+                <source>Error initializing video selector:</source>
+                <target>Fehler beim Initialisieren der Videoauswahl:</target>
+            </trans-unit>
+            <trans-unit id="js.fileSelectorNotLoaded">
+                <source>FileSelector library not loaded</source>
+                <target>FileSelector-Bibliothek nicht geladen</target>
+            </trans-unit>
+
+            <!-- JavaScript Messages - File Selector -->
+            <trans-unit id="js.credentialsNotConfigured">
+                <source>Mediaflow credentials not configured. Please configure the extension settings in the TYPO3 backend.</source>
+                <target>Mediaflow-Zugangsdaten nicht konfiguriert. Bitte konfigurieren Sie die Erweiterungseinstellungen im TYPO3-Backend.</target>
+            </trans-unit>
+            <trans-unit id="js.checkCdnLinks">
+                <source>FileSelector library not loaded. Please check the CDN links.</source>
+                <target>FileSelector-Bibliothek nicht geladen. Bitte überprüfen Sie die CDN-Links.</target>
+            </trans-unit>
+            <trans-unit id="js.error">
+                <source>Error:</source>
+                <target>Fehler:</target>
+            </trans-unit>
+            <trans-unit id="js.checkConsoleDetails">
+                <source>Check console for details. Ensure: 1) Valid credentials, 2) Internet connection, 3) FileSelector library loaded</source>
+                <target>Details in der Konsole prüfen. Stellen Sie sicher: 1) Gültige Zugangsdaten, 2) Internetverbindung, 3) FileSelector-Bibliothek geladen</target>
+            </trans-unit>
+            <trans-unit id="js.videoEmbeddingNotSupported">
+                <source>Video embedding is not supported here.</source>
+                <target>Videoeinbettung wird hier nicht unterstützt.</target>
+            </trans-unit>
+            <trans-unit id="js.useVideoElement">
+                <source>Please use the Mediaflow Video special element in the content editor to add videos.</source>
+                <target>Bitte verwenden Sie das Mediaflow Video Spezialelement im Inhaltseditor, um Videos hinzuzufügen.</target>
+            </trans-unit>
+            <trans-unit id="js.fileImportedSuccess">
+                <source>File Imported Successfully!</source>
+                <target>Datei erfolgreich importiert!</target>
+            </trans-unit>
+            <trans-unit id="js.name">
+                <source>Name:</source>
+                <target>Name:</target>
+            </trans-unit>
+            <trans-unit id="js.publicUrl">
+                <source>Public URL:</source>
+                <target>Öffentliche URL:</target>
+            </trans-unit>
+            <trans-unit id="js.viewFile">
+                <source>View File</source>
+                <target>Datei anzeigen</target>
+            </trans-unit>
+            <trans-unit id="js.importFailed">
+                <source>Import Failed</source>
+                <target>Import fehlgeschlagen</target>
+            </trans-unit>
+            <trans-unit id="js.checkConsoleNotImported">
+                <source>Check console for details. File was selected but not imported to TYPO3.</source>
+                <target>Details in der Konsole prüfen. Die Datei wurde ausgewählt, aber nicht in TYPO3 importiert.</target>
+            </trans-unit>
+
+            <!-- JavaScript Messages - File Field Integration -->
+            <trans-unit id="js.pleaseSaveFirst">
+                <source>Please save this content element before adding files from Mediaflow.</source>
+                <target>Bitte speichern Sie dieses Inhaltselement, bevor Sie Dateien aus Mediaflow hinzufügen.</target>
+            </trans-unit>
+            <trans-unit id="js.importingFile">
+                <source>Importing file from Mediaflow...</source>
+                <target>Datei wird aus Mediaflow importiert...</target>
+            </trans-unit>
+            <trans-unit id="js.fileAdded">
+                <source>File added.</source>
+                <target>Datei hinzugefügt.</target>
+            </trans-unit>
+            <trans-unit id="js.fileAddedRefreshing">
+                <source>File added. Refreshing…</source>
+                <target>Datei hinzugefügt. Wird aktualisiert…</target>
+            </trans-unit>
+            <trans-unit id="js.importFailedPrefix">
+                <source>Import failed:</source>
+                <target>Import fehlgeschlagen:</target>
+            </trans-unit>
+            <trans-unit id="js.containerNotFound">
+                <source>Container not found</source>
+                <target>Container nicht gefunden</target>
+            </trans-unit>
+            <trans-unit id="js.fileSelectorLibraryNotLoaded">
+                <source>Mediaflow FileSelector library not loaded</source>
+                <target>Mediaflow FileSelector-Bibliothek nicht geladen</target>
+            </trans-unit>
+            <trans-unit id="js.errorSelectingFile">
+                <source>Error selecting file:</source>
+                <target>Fehler beim Auswählen der Datei:</target>
+            </trans-unit>
+            <trans-unit id="js.errorInitializingFileSelector">
+                <source>Error initializing file selector:</source>
+                <target>Fehler beim Initialisieren der Dateiauswahl:</target>
+            </trans-unit>
+            <trans-unit id="js.configurationError">
+                <source>Configuration error:</source>
+                <target>Konfigurationsfehler:</target>
+            </trans-unit>
+
+            <!-- File Field Controls -->
+            <trans-unit id="button.fromMediaflow">
+                <source>From Mediaflow</source>
+                <target>Aus Mediaflow</target>
+            </trans-unit>
+            <trans-unit id="button.fromMediaflowTitle">
+                <source>Select file from Mediaflow</source>
+                <target>Datei aus Mediaflow auswählen</target>
+            </trans-unit>
+
+            <!-- Frontend Video Element -->
+            <trans-unit id="frontend.video.title">
+                <source>Mediaflow Video</source>
+                <target>Mediaflow Video</target>
+            </trans-unit>
+            <trans-unit id="frontend.video.id">
+                <source>Video ID:</source>
+                <target>Video-ID:</target>
+            </trans-unit>
+            <trans-unit id="frontend.video.embedCodeNotAvailable">
+                <source>Embed code not available. Please check the Mediaflow configuration.</source>
+                <target>Einbettungscode nicht verfügbar. Bitte überprüfen Sie die Mediaflow-Konfiguration.</target>
+            </trans-unit>
+            <trans-unit id="frontend.video.noVideoSelected">
+                <source>No video selected</source>
+                <target>Kein Video ausgewählt</target>
+            </trans-unit>
+            <trans-unit id="frontend.video.pleaseSelectVideo">
+                <source>Please select a video from the Mediaflow library.</source>
+                <target>Bitte wählen Sie ein Video aus der Mediaflow-Bibliothek aus.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
+

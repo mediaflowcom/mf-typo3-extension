@@ -1,0 +1,45 @@
+/* Mediaflow Video Container Styles */
+/* Ensure the container respects its parent width and doesn't overflow */
+.ce-mediaflow-video .mediaflow-video-container {
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Constrain iframes within the container - width must be 100% max */
+.ce-mediaflow-video .mediaflow-video-container iframe {
+    max-width: 100% !important;
+    width: 100% !important;
+    display: block;
+}
+
+/* Constrain video elements */
+.ce-mediaflow-video .mediaflow-video-container video {
+    max-width: 100% !important;
+    width: 100% !important;
+    height: auto;
+    display: block;
+}
+
+/* Constrain embed and object elements */
+.ce-mediaflow-video .mediaflow-video-container embed,
+.ce-mediaflow-video .mediaflow-video-container object {
+    max-width: 100% !important;
+    width: 100% !important;
+    display: block;
+}
+
+/* Constrain any direct child wrapper elements that might contain video players */
+.ce-mediaflow-video .mediaflow-video-container > div {
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box;
+}
+
+/* Ensure all nested elements respect container boundaries */
+.ce-mediaflow-video .mediaflow-video-container * {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+

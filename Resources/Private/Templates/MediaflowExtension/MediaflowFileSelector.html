@@ -1,0 +1,66 @@
+<html data-namespace-typo3-fluid="true" xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers">
+
+    <f:layout name="Module" />
+
+    <f:section name="Content">
+        <div class="row">
+            <div class="col-12">
+                <h1>{title}</h1>
+                <f:format.raw>{content}</f:format.raw>
+
+                <f:if condition="{config.clientId} == '' || {config.clientSecret} == '' || {config.refreshToken} == ''">
+                    <div class="alert alert-warning mt-4">
+                        <h4>⚠️ <f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.required" /></h4>
+                        <p><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.pleaseConfigureCredentials" /></p>
+                        <ol>
+                            <li><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.step1" /></li>
+                            <li><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.step2" /></li>
+                            <li><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.step3" /></li>
+                        </ol>
+                        <p><strong><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.missing" /></strong>
+                        <f:if condition="{config.clientId} == ''"> <f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.clientId" /></f:if>
+                        <f:if condition="{config.clientSecret} == ''"> <f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.clientSecret" /></f:if>
+                        <f:if condition="{config.refreshToken} == ''"> <f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.refreshToken" /></f:if>
+                        </p>
+                    </div>
+                </f:if>
+
+                <div class="card mt-4">
+                    <div class="card-header">
+                        <h3><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:module.fileSelectorTitle" /></h3>
+                    </div>
+                    <div class="card-body">
+                        <f:if condition="{config.clientId} == '' || {config.clientSecret} == '' || {config.refreshToken} == ''">
+                            <p><strong><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.pleaseConfigureFirst" /></strong></p>
+                        </f:if>
+
+                        <div id="selected-files" class="mt-3"></div>
+
+                        <div id="mediaflow-container" style="min-height: 400px"
+                             data-client-id="{config.clientId}"
+                             data-client-secret="{config.clientSecret}"
+                             data-refresh-token="{config.refreshToken}"
+                             data-locale="{config.locale}"
+                             data-allowed-file-types="{config.allowedFileTypes}"
+                             data-i18n-credentials-not-configured="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.credentialsNotConfigured')}"
+                             data-i18n-check-cdn-links="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.checkCdnLinks')}"
+                             data-i18n-error="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.error')}"
+                             data-i18n-check-console-details="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.checkConsoleDetails')}"
+                             data-i18n-video-not-supported="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.videoEmbeddingNotSupported')}"
+                             data-i18n-use-video-element="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.useVideoElement')}"
+                             data-i18n-file-imported-success="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.fileImportedSuccess')}"
+                             data-i18n-name="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.name')}"
+                             data-i18n-public-url="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.publicUrl')}"
+                             data-i18n-view-file="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.viewFile')}"
+                             data-i18n-import-failed="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.importFailed')}"
+                             data-i18n-check-console-not-imported="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.checkConsoleNotImported')}">
+                            <button id="open-file-selector" class="btn btn-primary"><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:button.openFileSelector" /></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </f:section>
+
+</html>

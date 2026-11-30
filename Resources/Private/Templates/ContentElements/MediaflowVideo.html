@@ -1,0 +1,32 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Default" />
+
+<f:section name="Main">
+    <div class="ce-mediaflow-video">
+        <f:if condition="{data.tx_mediaflow_embed_code}">
+            <f:then>
+                <div class="mediaflow-video-container">
+                    <f:format.raw>{data.tx_mediaflow_embed_code}</f:format.raw>
+                </div>
+            </f:then>
+            <f:else>
+                <f:if condition="{data.tx_mediaflow_id}">
+                    <f:then>
+                        <div class="alert alert-info">
+                            <strong><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:frontend.video.title" /></strong><br>
+                            <f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:frontend.video.id" /> {data.tx_mediaflow_id}<br>
+                            <small><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:frontend.video.embedCodeNotAvailable" /></small>
+                        </div>
+                    </f:then>
+                    <f:else>
+                        <div class="alert alert-warning">
+                            <strong><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:frontend.video.noVideoSelected" /></strong><br>
+                            <f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:frontend.video.pleaseSelectVideo" />
+                        </div>
+                    </f:else>
+                </f:if>
+            </f:else>
+        </f:if>
+    </div>
+</f:section>
+</html>

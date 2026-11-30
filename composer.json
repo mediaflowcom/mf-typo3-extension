@@ -1,0 +1,42 @@
+{
+    "name": "mediaflowcom/typo3",
+    "type": "typo3-cms-extension",
+    "description": "Integration of the Mediaflow image/video database (DAM) into the TYPO3 CMS.",
+    "homepage": "https://www.mediaflow.com/en/product/integrations/",
+    "license": "GPL-2.0-or-later",
+    "keywords": [
+        "TYPO3 CMS",
+        "TYPO3 extension",
+        "Mediaflow",
+        "DAM",
+        "digital asset management",
+        "FAL"
+    ],
+    "authors": [
+        {
+            "name": "Mediaflow Europe AB",
+            "email": "professional-services@mediaflow.com",
+            "homepage": "https://www.mediaflow.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/mediaflowcom/mf-typo3-extension/issues",
+        "source": "https://github.com/mediaflowcom/mf-typo3-extension"
+    },
+    "require": {
+        "php": "^8.2",
+        "typo3/cms-backend": "^13.4",
+        "typo3/cms-core": "^13.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mediaflow\\Mediaflow\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "mediaflow"
+        }
+    }
+}

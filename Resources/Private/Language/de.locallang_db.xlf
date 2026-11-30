@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+    <file source-language="en" target-language="de" datatype="plaintext" original="messages" date="2025-07-01UTC10:48:230">
+        <header>
+            <authorName>d-serv GmbH Team</authorName>
+            <authorEmail>server-support@dserv.de</authorEmail>
+        </header>
+        <body>
+            <!-- Mediaflow Video Content Element -->
+            <trans-unit id="tt_content.CType.mediaflow_video">
+                <source>Mediaflow Video</source>
+                <target>Mediaflow Video</target>
+            </trans-unit>
+            <trans-unit id="tt_content.CType.mediaflow_video.description">
+                <source>Embed videos from Mediaflow media library</source>
+                <target>Videos aus der Mediaflow Medienbibliothek einbetten</target>
+            </trans-unit>
+            <trans-unit id="tt_content.tabs.mediaflow">
+                <source>Mediaflow</source>
+                <target>Mediaflow</target>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_mediaflow_id">
+                <source>Mediaflow ID</source>
+                <target>Mediaflow-ID</target>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_mediaflow_embed_code">
+                <source>Embed Code</source>
+                <target>Einbettungscode</target>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_mediaflow_embed_method">
+                <source>Embed Method</source>
+                <target>Einbettungsmethode</target>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_mediaflow_poster">
+                <source>Poster Image</source>
+                <target>Vorschaubild</target>
+            </trans-unit>
+            <trans-unit id="sys_file_metadata.tx_mediaflow_id">
+                <source>Mediaflow ID</source>
+                <target>Mediaflow-ID</target>
+            </trans-unit>
+
+            <!-- Embed Method Options -->
+            <trans-unit id="tt_content.tx_mediaflow_embed_method.javascript">
+                <source>JavaScript</source>
+                <target>JavaScript</target>
+            </trans-unit>
+            <trans-unit id="tt_content.tx_mediaflow_embed_method.iframe">
+                <source>iframe</source>
+                <target>iframe</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
+
