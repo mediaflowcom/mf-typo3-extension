@@ -1,0 +1,51 @@
+<html data-namespace-typo3-fluid="true" xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers">
+
+<div class="formengine-field-item t3js-formengine-field-item">
+    <f:if condition="{hasConfig}">
+        <f:then>
+            <f:if condition="{itemValue}">
+                <div class="current-video mb-3">
+                    <h5><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:label.currentVideo" /></h5>
+                    <div class="video-info">
+                        <strong><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:label.mediaflowId" /></strong> {itemValue}
+                    </div>
+                </div>
+            </f:if>
+
+            <input type="hidden" name="{fieldName}" id="{fieldId}" value="{itemValue}" data-formengine-input-name="{fieldName}" />
+
+            <div class="mediaflow-selector"
+                 data-i18n-video-selected="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.videoSelected')}"
+                 data-i18n-video-cleared="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.videoSelectionCleared')}"
+                 data-i18n-error-selecting="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.errorSelectingVideo')}"
+                 data-i18n-error-initializing="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.errorInitializingSelector')}"
+                 data-i18n-fileselector-not-loaded="{f:translate(key: 'LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:js.fileSelectorNotLoaded')}">
+                <button type="button" class="btn btn-primary" id="select-mediaflow-video-{fieldId}">
+                    <span class="t3js-icon icon icon-size-small icon-state-default icon-actions-document-open" data-identifier="actions-document-open">
+                        <span class="icon-markup"><i class="fa fa-video"></i></span>
+                    </span>
+                    <f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:button.selectVideo" />
+                </button>
+
+                <f:if condition="{itemValue}">
+                    <button type="button" class="btn btn-default ml-2" id="clear-mediaflow-video-{fieldId}">
+                        <f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:button.clearSelection" />
+                    </button>
+                </f:if>
+
+                <div id="mediaflow-container-{fieldId}" style="min-height: 400px; margin-top: 15px; display: none;"></div>
+            </div>
+
+            <script type="application/json" id="mediaflow-config-{fieldId}">
+                <f:format.raw>{jsConfig}</f:format.raw>
+            </script>
+        </f:then>
+        <f:else>
+            <div class="alert alert-warning">
+                <strong><f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.notConfigured" /></strong><br>
+                <f:translate key="LLL:EXT:mediaflow/Resources/Private/Language/locallang.xlf:config.pleaseConfigureExtension" />
+            </div>
+        </f:else>
+    </f:if>
+</div>
+</html>

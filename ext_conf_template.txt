@@ -1,0 +1,14 @@
+# cat=basic/enable; type=string; label=Mediaflow Client ID: Enter your Mediaflow API Client ID
+clientId =
+
+# cat=basic/enable; type=string; label=Mediaflow Client Secret: Enter your Mediaflow API Client Secret
+clientSecret =
+
+# cat=basic/enable; type=string; label=Mediaflow Refresh Token: Enter your Mediaflow API Refresh Token
+refreshToken =
+
+# cat=basic/enable; type=options[Swedish=sv_SE,English=en_US,Norwegian=no_NB,Finnish=fi_FI,German=de_DE]; label=Locale: Select the UI language for the file selector
+locale = en_US
+
+# cat=advanced/enable; type=string; label=Allowed File Types: Comma-separated list of allowed file extensions (e.g., jpg,jpeg,png,mp4)
+allowedFileTypes = jpg,jpeg,tif,tiff,png,mp4,mov,avi

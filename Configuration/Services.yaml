@@ -1,0 +1,31 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Mediaflow\Mediaflow\:
+    resource: '../Classes/*'
+    exclude: '../Classes/Domain/Model/*'
+
+  Mediaflow\Mediaflow\Controller\MediaflowController:
+    public: true
+    tags: ['backend.controller']
+
+  Mediaflow\Mediaflow\Controller\AjaxController:
+    public: true
+
+  Mediaflow\Mediaflow\EventListener\CustomFileControlsEventListener:
+    tags:
+      - name: event.listener
+        identifier: 'mediaflow/custom-file-controls'
+        event: TYPO3\CMS\Backend\Form\Event\CustomFileControlsEvent
+
+  Mediaflow\Mediaflow\EventListener\AfterFileDeletedEventListener:
+    tags:
+      - name: event.listener
+        identifier: 'mediaflow/after-file-deleted'
+        event: TYPO3\CMS\Core\Resource\Event\AfterFileDeletedEvent
+
+  Mediaflow\Mediaflow\FormEngine\MediaflowVideoSelectElement:
+    public: true
